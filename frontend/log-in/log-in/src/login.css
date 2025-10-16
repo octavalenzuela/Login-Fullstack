@@ -1,0 +1,131 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, rgb(28, 28, 165), rgb(10, 10, 110));
+  position: relative;
+}
+
+.login-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(5px);
+}
+
+.login-form {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(15px);
+  border-radius: 16px;
+  padding: 40px 45px;
+  width: 380px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  text-align: center;
+}
+
+.login-form h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.login-form input::placeholder {
+  color: #ddd;
+}
+
+.login-form input:focus {
+  border-color: #00aaff;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.login-form button[type="submit"] {
+  width: 100%;
+  background: #00aaff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-form button[type="submit"]:hover {
+  background: #0092dd;
+}
+
+.login-form button[type="button"] {
+  background: transparent;
+  color: #00aaff;
+  border: none;
+  cursor: pointer;
+  margin-top: 8px;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.login-form button[type="button"]:hover {
+  color: #66cfff;
+}
+
+.login-form .mt-3 button {
+  font-size: 13px;
+  color: #00aaff;
+  text-decoration: underline;
+  margin-top: 10px;
+}
+
+.login-form input[type="checkbox"] {
+  accent-color: #00aaff;
+}
+
+@media (max-width: 480px) {
+  .login-form {
+    width: 90%;
+    padding: 30px 25px;
+  }
+  .login-form h2 {
+    font-size: 24px;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Aplica la animación al formulario */
+.login-form,
+.register-form,
+.forgot-form,
+.reset-form {
+  animation: fadeInUp 0.8s ease;
+}

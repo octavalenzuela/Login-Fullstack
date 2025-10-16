@@ -1,0 +1,46 @@
+.home-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, rgb(28, 28, 165), rgb(10, 10, 110));
+  color: #fff;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 0.8s ease;
+}
+
+.home-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.home-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #00aaff;
+}
+
+.home-header p {
+  color: #cfdfff;
+  font-size: 16px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-header h1 {
+    font-size: 26px;
+  }
+
+  .home-card {
+    padding: 20px 25px;
+  }
+}
