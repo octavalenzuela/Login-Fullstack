@@ -29,5 +29,4 @@ El proyecto está organizado en dos carpetas principales: `front` y `back`.
 
 ---
 
-## Estructura del proyecto
 
